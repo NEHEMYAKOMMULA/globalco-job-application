@@ -1,0 +1,459 @@
+# AI Job Board - Project Documentation
+
+## Project Information
+
+**Project Name:** AI Job Board
+
+**Developer:** Kommula Nehemya
+
+**Technology Stack:**
+- React.js
+- Vite
+- Tailwind CSS
+- JavaScript (ES6)
+- React Router DOM
+
+---
+
+# 1. Project Overview
+
+AI Job Board is a modern web application that allows users to search and explore job opportunities through a clean and responsive interface. It also provides an Admin Dashboard to manage job listings.
+
+The application demonstrates frontend development skills, routing, state management, responsive UI design, and component-based architecture.
+
+---
+
+# 2. Project Objectives
+
+The primary objectives of this project are:
+
+- Develop a responsive job portal.
+- Display available job listings.
+- Implement search and filtering functionality.
+- Provide detailed job information.
+- Allow users to submit a job application.
+- Create an Admin Dashboard for managing jobs.
+- Demonstrate modern frontend development practices.
+
+---
+
+# 3. Features
+
+## User Features
+
+### Home Page
+
+- Responsive Navigation Bar
+- Hero Section
+- Statistics Section
+- Featured Companies
+- Job Listings
+- Responsive Layout
+
+---
+
+### Search
+
+Users can search jobs by:
+
+- Job Title
+- Company Name
+- Location
+
+---
+
+### Filters
+
+Users can filter jobs by:
+
+- Location
+- Job Type
+
+---
+
+### Job Card
+
+Each Job Card displays:
+
+- Company Name
+- Job Title
+- Location
+- Salary
+- Job Type
+- Experience
+- Posted Date
+- Required Skills
+- Featured Badge
+- View Details Button
+
+---
+
+### Job Details
+
+The Job Details page contains:
+
+- Complete Job Information
+- Company Name
+- Salary
+- Experience
+- Posted Date
+- Skills
+- Job Description
+- Apply Button
+
+---
+
+### Apply Modal
+
+Users can submit:
+
+- Full Name
+- Email
+- Resume Link
+- Cover Letter
+
+---
+
+# 4. Admin Dashboard
+
+The Admin Dashboard includes:
+
+- Dashboard Statistics
+- Total Jobs
+- Companies
+- Locations
+- Add New Job
+- Search Jobs
+- Edit Job
+- Delete Job
+- Delete Confirmation
+
+---
+
+# 5. Technology Used
+
+| Technology | Purpose |
+|------------|---------|
+| React.js | Frontend Framework |
+| Vite | Development Server |
+| Tailwind CSS | UI Styling |
+| React Router DOM | Navigation |
+| JavaScript | Programming |
+
+---
+
+# 6. Folder Structure
+
+```
+src
+│
+├── components
+│
+│   Navbar.jsx
+│   Hero.jsx
+│   Footer.jsx
+│   SearchBar.jsx
+│   Stats.jsx
+│   FeaturedCompanies.jsx
+│   JobCard.jsx
+│   ApplyModal.jsx
+│
+├── pages
+│
+│   Home.jsx
+│   JobDetails.jsx
+│   Admin.jsx
+│
+├── data
+│
+│   jobs.js
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+# 7. Component Description
+
+## Navbar
+
+Displays navigation links.
+
+- Home
+- Jobs
+- Admin
+
+---
+
+## Hero
+
+Displays
+
+- Heading
+- Subtitle
+
+---
+
+## Statistics
+
+Displays
+
+- Total Jobs
+- Companies
+- Locations
+
+---
+
+## Featured Companies
+
+Displays company badges including
+
+- Infosys
+- TCS
+- IBM
+- Microsoft
+- Deloitte
+- Accenture
+- Capgemini
+- Cognizant
+- HCLTech
+- Wipro
+
+---
+
+## Job Card
+
+Displays
+
+- Title
+- Company
+- Salary
+- Location
+- Skills
+- Experience
+- View Details Button
+
+---
+
+## Job Details
+
+Displays complete information of a selected job.
+
+---
+
+## Apply Modal
+
+Collects application information from the user.
+
+---
+
+## Admin Dashboard
+
+Provides management functionality for job listings.
+
+---
+
+# 8. Routing
+
+| Route | Description |
+|--------|-------------|
+| / | Home |
+| /job/:id | Job Details |
+| /admin | Admin Dashboard |
+
+---
+
+# 9. State Management
+
+React useState is used for
+
+- Search
+- Filters
+- Admin Job List
+- Add Job Form
+- Apply Modal
+
+---
+
+# 10. Responsive Design
+
+The application supports
+
+- Desktop
+- Tablet
+- Mobile
+
+using Tailwind CSS responsive classes.
+
+---
+
+# 11. User Flow
+
+Home
+
+↓
+
+Search Jobs
+
+↓
+
+Filter Jobs
+
+↓
+
+View Job
+
+↓
+
+Apply
+
+---
+
+# 12. Admin Flow
+
+Admin Login (Demo)
+
+↓
+
+Dashboard
+
+↓
+
+Add Job
+
+↓
+
+Search Job
+
+↓
+
+Edit Job
+
+↓
+
+Delete Job
+
+---
+
+# 13. AI Assistance
+
+Artificial Intelligence tools were used for:
+
+- UI Design Guidance
+- Component Generation
+- Documentation Drafting
+- Code Suggestions
+- CI/CD Workflow Guidance
+
+The project was manually assembled, customized, tested, and debugged by the developer.
+
+---
+
+# 14. Current Limitations
+
+This project is frontend-focused.
+
+Current limitations include:
+
+- No backend server
+- No database integration
+- No authentication
+- Local state only
+- Jobs are not permanently stored
+
+---
+
+# 15. Future Enhancements
+
+Future improvements may include:
+
+- Spring Boot Backend
+- MySQL Database
+- JWT Authentication
+- User Login
+- Company Login
+- Resume Upload
+- Email Notifications
+- Saved Jobs
+- Pagination
+- REST API Integration
+- Cloud Deployment
+
+---
+
+# 16. Testing
+
+The following features were tested:
+
+✅ Search
+
+✅ Filters
+
+✅ Responsive Layout
+
+✅ View Details
+
+✅ Apply Modal
+
+✅ Admin Dashboard
+
+✅ Add Job
+
+✅ Delete Job
+
+---
+
+# 17. Build Instructions
+
+Install dependencies
+
+```
+npm install
+```
+
+Run development server
+
+```
+npm run dev
+```
+
+Build project
+
+```
+npm run build
+```
+
+Preview production build
+
+```
+npm run preview
+```
+
+---
+
+# 18. Conclusion
+
+AI Job Board demonstrates modern frontend development using React, Tailwind CSS, and Vite.
+
+The project focuses on user experience, responsive design, reusable components, routing, and admin functionality while maintaining clean code organization.
+
+This project was created as part of a Software Engineer technical assessment to demonstrate frontend engineering skills and best development practices.
+
+---
+
+## Developer
+
+**Kommula Nehemya**
+
+Java Developer
+
+Email:
+your-email@example.com
+
+GitHub:
+https://github.com/YOUR_USERNAME
+
+LinkedIn:
+https://linkedin.com/in/YOUR_LINKEDIN
